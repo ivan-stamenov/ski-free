@@ -1,0 +1,13 @@
+{
+  "name": "js-starter-code",
+  "version": "1.0.0",
+  "description": "Ski Free Game",
+  "main": "script.js",
+  "scripts": {
+    "start": "lite-server"
+  },
+  "author": "Ivaho",
+  "devDependencies": {
+    "lite-server": "^2.6.1"
+  }
+}
